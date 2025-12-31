@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Call - AI Video Dial",
+  "description": "A futuristic video calling app where you can dial any persona and have real-time audio-visual conversations using the Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
